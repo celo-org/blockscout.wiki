@@ -1,1 +1,1 @@
-Welcome to the blockscout wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the blockscout wiki!
